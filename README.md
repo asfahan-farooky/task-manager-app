@@ -4,11 +4,11 @@ A Task Manager Full Stack App are build by using the React.js, Node.js, Express.
 
 ## Features
 
--You can make the task
--You are view the all task
--You can mark the task as a complete task
--You are delete your task
--We are handele the basic task
+- You can make the task
+- You are view the all task
+- You can mark the task as a complete task
+- You are delete your task
+- We are handele the basic task
 
 ## Tech Stack
 
@@ -34,7 +34,7 @@ task-manager-app/
 
 ### 1. Clone the repository
 
-git clone <your-repo-link
+git clone https://github.com/asfahan-farooky/task-manager-app.git
 
 ### 2. Backend Setup
 
