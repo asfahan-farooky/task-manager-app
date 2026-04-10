@@ -1,14 +1,14 @@
 # Task Manager App
 
-A simple full stack Task Manager application built using React, Node.js, Express, and MongoDB.
+A Task Manager Full Stack App are build by using the React.js, Node.js, Express.js and MongoDB.
 
 ## Features
 
-- Create tasks
-- View all tasks
-- Mark tasks as completed
-- Delete tasks
-- Basic error handling and loading states
+-You can make the task
+-You are view the all task
+-You can mark the task as a complete task
+-You are delete your task
+-We are handele the basic task
 
 ## Tech Stack
 
@@ -34,7 +34,7 @@ task-manager-app/
 
 ### 1. Clone the repository
 
-git clone <your-repo-link>
+git clone <your-repo-link
 
 ### 2. Backend Setup
 
